@@ -1,7 +1,7 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Server para integrar MQTT, Telegram Bot y ChatGPT API",
   "main": "index.js",
   "scripts": {
     "start": "node src/index.js",
